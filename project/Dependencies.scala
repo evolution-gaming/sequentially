@@ -29,7 +29,7 @@ object Dependencies {
   }
 
   object CatsEffect {
-    private val Version = "3.7.1"
+    private val Version = "3.7.2"
 
     val effect = "org.typelevel" %% "cats-effect" % Version
     val laws = "org.typelevel" %% "cats-effect-laws" % Version % Test
